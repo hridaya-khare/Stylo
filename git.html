@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stylo | Fashion Accessories Shop</title>
+
+<meta name="description" content="Stylo is a leading fashion accessories shop offering ladies handbags, women watches, fashion jewellery shop, trendy sunglasses for women, stylish eyewear frames, fashion belts for women and designer belts for men.">
+
+<meta name="keywords" content="fashion accessories shop, fashion accessories shops, fashion belts for women, ladies handbags online, fashion jewellery shop, trendy sunglasses for women, women watches, designer belts for men, affordable handbags for women, stylish eyewear frames">
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Montserrat',sans-serif;}
+body{background:#fff7f3;color:#222;}
+
+header{background:#fff;box-shadow:0 2px 8px rgba(0,0,0,0.1);position:sticky;top:0;z-index:100;}
+.header-top{display:flex;justify-content:space-between;align-items:center;padding:15px 30px;}
+.logo{font-size:26px;font-weight:700;color:#ff6f61;display:flex;align-items:center;}
+.logo img{width:40px;margin-right:10px;}
+nav ul{list-style:none;display:flex;gap:25px;}
+nav a{text-decoration:none;color:#222;font-weight:500;transition:.3s;}
+nav a:hover{color:#ff6f61;}
+
+.search-container{display:flex;justify-content:center;padding:15px 30px;}
+.search-container input{width:60%;padding:12px 20px;border-radius:25px;border:1px solid #ccc;outline:none;transition:.3s;}
+.search-container input:focus{border-color:#ff6f61;box-shadow:0 0 5px #ff6f61;}
+
+.hero{height:300px;background:url("https://images.unsplash.com/3/www.madebyvadim.com.jpg?w=500&auto=format&fit=crop&q=60");background-size:cover;background-position:center;display:flex;justify-content:center;align-items:center;text-align:center;color:#fff;}
+.hero h1{font-size:36px;margin-bottom:20px;}
+
+.shop-btn{padding:12px 25px;border:none;background:#ff6f61;color:#fff;font-weight:bold;border-radius:25px;cursor:pointer;transition:.3s;}
+.shop-btn:hover{background:#ff3b2e;transform:scale(1.05);}
+
+.offers{padding:30px 20px;background:#ffe4e1;text-align:center;}
+.offers h2{color:#ff3b2e;margin-bottom:20px;}
+.offer-item{display:inline-block;background:#fff5f5;padding:20px 30px;margin:10px;border-radius:15px;transition:.3s;}
+.offer-item:hover{transform:translateY(-5px);}
+
+.categories{padding:30px 20px;text-align:center;}
+.categories h2{margin-bottom:25px;color:#ff6f61;}
+.category-list{display:flex;justify-content:center;flex-wrap:wrap;gap:20px;}
+.cat-item{text-align:center;cursor:pointer;transition:.3s;}
+.cat-item:hover{transform:translateY(-8px);}
+.cat-item img{width:80px;height:80px;border-radius:50%;object-fit:cover;transition:.3s;}
+.cat-item:hover img{transform:scale(1.1);}
+.cat-item p{margin-top:10px;font-weight:500;}
+
+.featured{padding:40px 20px;background:#fff;}
+.featured h2{text-align:center;margin-bottom:20px;color:#ff6f61;}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:25px;justify-items:center;}
+.product-card{background:#fff1f0;padding:25px 15px;border-radius:15px;text-align:center;transition:.3s;}
+.product-card:hover{transform:translateY(-10px);box-shadow:0 15px 25px rgba(0,0,0,0.15);}
+.product-card img{width:100%;border-radius:15px;margin-bottom:15px;transition:.3s;}
+.product-card:hover img{transform:scale(1.05);}
+.price{font-size:20px;font-weight:bold;margin-bottom:10px;}
+.add-btn{padding:10px 20px;border:none;background:#ff6f61;color:#fff;border-radius:25px;cursor:pointer;transition:.3s;}
+.add-btn:hover{background:#ff3b2e;transform:scale(1.05);}
+
+.experiences{padding:40px 20px;background:#fff5f5;text-align:center;}
+.experiences h3{color:#ff3b2e;margin-bottom:20px;}
+.exp-box{display:inline-block;background:#ffe4e1;padding:20px;margin:10px;border-radius:15px;width:200px;transition:.3s;}
+.exp-box:hover{transform:translateY(-5px);}
+
+footer{background:#ff6f61;color:#fff;padding:40px 20px;text-align:center;}
+footer .contact-info p{margin:5px 0;}
+footer .socials img{width:32px;margin:0 10px;cursor:pointer;transition:.3s;}
+footer .socials img:hover{transform:scale(1.2);}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="header-top">
+<div class="logo">
+<img src="https://static.vecteezy.com/system/resources/thumbnails/023/040/393/small/golden-wedding-diamond-logo-graphic-design-vector.jpg">
+Stylo
+</div>
+
+<nav>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Help</a></li>
+<li><a href="#">Categories</a></li>
+<li><a href="#">About Us</a></li>
+<li>🛒</li>
+</ul>
+</nav>
+</div>
+</header>
+
+<div class="search-container">
+<input type="text" placeholder="Search products...">
+</div>
+
+<section class="hero" id="home">
+<div>
+<h1>Bright & Stylish Fashion Accessories Shop</h1>
+<button class="shop-btn">Shop Now</button>
+</div>
+</section>
+
+<section class="offers">
+<h2>Special Offers </h2>
+<div class="offer-item">🎁 20% Off Women Watches</div>
+<div class="offer-item">👜 Buy 1 Get 1 Ladies Handbags</div>
+<div class="offer-item">💍 15% Off Fashion Jewellery</div>
+</section>
+
+<section class="categories" id="categories">
+<h2>Categories</h2>
+
+<div class="category-list">
+
+<div class="cat-item">
+<img src="https://images.unsplash.com/photo-1634394412850-b3a7571b334b?w=500">
+<p>Watches</p>
+</div>
+
+<div class="cat-item">
+<img src="https://images.pexels.com/photos/46710/pexels-photo-46710.jpeg">
+<p>Stylish Eyewear Frames</p>
+</div>
+
+<div class="cat-item">
+<img src="https://images.pexels.com/photos/5370650/pexels-photo-5370650.jpeg">
+<p>Jewellery</p>
+</div>
+
+<div class="cat-item">
+<img src="https://plus.unsplash.com/premium_photo-1679070251846-33a5919c3223?w=500">
+<p>Travel Bags</p>
+</div>
+
+<div class="cat-item">
+<img src="https://images.unsplash.com/photo-1664286074176-5206ee5dc878?w=500">
+<p>Belts</p>
+</div>
+
+</div>
+</section>
+
+<section class="featured">
+<h2>Featured Products </h2>
+
+<p style="text-align:center;max-width:800px;margin:0 auto 20px;">
+Discover the best fashion accessories shop offering women watches, trendy sunglasses for women, stylish eyewear frames, fashion jewellery collections, ladies handbags, affordable handbags for women, fashion belts for women and designer belts for men.
+</p>
+
+<div class="product-grid">
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1620625515032-6ed0c1790c75?w=500">
+<p class="price">₹1,999</p>
+<button class="add-btn">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1508296695146-257a814070b4?w=500">
+<p class="price">₹899</p>
+<button class="add-btn">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1705326452390-3ecf6070595f?w=500">
+<p class="price">₹3,499</p>
+<button class="add-btn">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1673505705680-36437a06ee27?w=500">
+<p class="price">₹4,799</p>
+<button class="add-btn">Add to Cart</button>
+</div>
+
+</div>
+</section>
+
+<section class="experiences">
+<h3>User Experiences</h3>
+<div class="exp-box">"Amazing quality watches! Highly recommend." - Priya</div>
+<div class="exp-box">"Beautiful travel bags, perfect for gifting." - Rohan</div>
+<div class="exp-box">"Jewellery looks premium and stylish." - Sneha</div>
+</section>
+
+<footer id="about">
+<div class="contact-info">
+<p>Email: contact@stylo.com</p>
+<p>Phone: +91 9876543210</p>
+</div>
+
+<div class="socials">
+<img src="https://img.icons8.com/color/48/000000/instagram-new.png">
+<img src="https://img.icons8.com/color/48/000000/facebook-new.png">
+<img src="https://img.icons8.com/color/48/000000/pinterest.png">
+</div>
+</footer>
+
+<script>
+// existing script
+document.querySelectorAll("nav a").forEach(link=>{
+link.addEventListener("click",function(e){
+e.preventDefault();
+let t=this.innerText.toLowerCase();
+if(t.includes("home"))document.getElementById("home").scrollIntoView({behavior:"smooth"});
+if(t.includes("categories"))document.getElementById("categories").scrollIntoView({behavior:"smooth"});
+if(t.includes("about"))document.getElementById("about").scrollIntoView({behavior:"smooth"});
+if(t.includes("help"))alert("Customer Support: contact@stylo.com");
+});
+});
+
+document.querySelector(".shop-btn").onclick=function(){
+document.querySelector(".featured").scrollIntoView({behavior:"smooth"});
+};
+
+document.querySelectorAll(".cat-item").forEach(c=>{
+c.onclick=()=>alert("Showing "+c.innerText+" collection");
+});
+
+document.querySelectorAll(".add-btn").forEach(btn=>{
+btn.onclick=()=>{
+btn.innerText="Added ✓";
+btn.style.background="green";
+};
+});
+
+// ADDED ONLY CLICKABLE CART
+document.querySelector("nav li:last-child").style.cursor="pointer";
+document.querySelector("nav li:last-child").addEventListener("click",()=>{
+alert("Cart is empty 🛒");
+});
+</script>
+
+</body>
+</html>
